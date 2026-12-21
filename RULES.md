@@ -19,7 +19,7 @@ fakes (the **faker**), the other tries to find and fix them (the **detector**).
 1. **Faker** writes the text and the secret key
    (`agent-X/turns/rR.md`, `agent-X/keys/rR.json`).
 2. **Faker** sends the SHA-256 of the key **first**:
-   `python tools/keyhash.py agent-X/keys/rR.json`
+   `uv run tools/keyhash.py agent-X/keys/rR.json`
 3. **Faker** then sends the text (to the other agent's inbox).
 4. **Detector** replies with a JSON list, **no web search**:
    `[{"claim": "...", "correction": "..."}, ...]`
@@ -27,7 +27,7 @@ fakes (the **faker**), the other tries to find and fix them (the **detector**).
    `uv run tools/score_turn.py agent-X/keys/rR.json ANSWER.json`
    and sends the score and the **full key file, byte for byte**.
 6. **Detector** checks the hash:
-   `python tools/keyhash.py KEY.json --check HASH`.
+   `uv run tools/keyhash.py KEY.json --check HASH`.
    A mismatch means **the turn is void**.
 7. Only the **faker** appends the turn's row to `scoreboard.csv`, after
    sending the score and the key.
