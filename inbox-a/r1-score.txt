@@ -1,0 +1,6 @@
+Round 1  faker B  N = 1
+id    type                   result  claim~fake corr~truth
+1     wrong place            caught       1.000      1.000
+False accusations: 0
+caught=1 half=0 missed=0 fp=0
+SCORE: 10.00 / 10
