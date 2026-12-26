@@ -1,0 +1,3 @@
+# Round 1 — Coca-Cola and brand building
+
+Coca-Cola was invented in 1886 by John Pemberton, a pharmacist in Atlanta, Georgia, who first sold it at a soda fountain for five cents a glass. His bookkeeper, Frank Robinson, suggested the name and wrote it in the flowing Spencerian script that is still the logo today. Asa Candler bought control of the company and spread the brand with coupons for free samples, clocks and calendars. In 1915 the Root Glass Company of Terre Haute, Indiana, designed the contour bottle, recognizable even in the dark. From 1931 Haddon Sundblom painted a warm Santa Claus for its Christmas ads, and the 1981 "Hilltop" commercial sang "I'd Like to Buy the World a Coke."
