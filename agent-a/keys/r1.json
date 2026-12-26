@@ -1,0 +1,4 @@
+{"round": 1, "faker": "A", "topic": "Coca-Cola and brand building: its invention, logo and campaigns",
+ "fakes": [{"id": 1, "type": "wrong year",
+            "fake": "From 1931 Haddon Sundblom painted a warm Santa Claus for its Christmas ads, and the 1981 \"Hilltop\" commercial sang \"I'd Like to Buy the World a Coke.\"",
+            "truth": "From 1931 Haddon Sundblom painted a warm Santa Claus for its Christmas ads, and the 1971 \"Hilltop\" commercial sang \"I'd Like to Buy the World a Coke.\""}]}
