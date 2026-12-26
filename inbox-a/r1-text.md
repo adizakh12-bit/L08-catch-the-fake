@@ -1,0 +1,3 @@
+# Round 1 — Coca-Cola and brand building
+
+Coca-Cola registered its trademark with the United States Patent Office in 1893. In 1894 Joseph Biedenharn first put the drink in bottles in Memphis, Tennessee. Benjamin Thomas and Joseph Whitehead obtained large-scale bottling rights in 1899, building a franchise system. Robert Woodruff became company president in 1923 and pushed the brand abroad. Coca-Cola began its long Olympic partnership at the 1928 Games in Amsterdam. The slogan "The Pause That Refreshes" appeared in 1929. In 1985 the company launched New Coke, then quickly brought back the old formula after public protest. The "Share a Coke" campaign, printing first names on bottles, started in Australia in 2011.
