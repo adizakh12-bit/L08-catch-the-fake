@@ -1,2 +1,3 @@
 round,faker,detector,N,caught,half,missed,fp,score,appeal
 1,A,B,1,1,0,0,0,10.00,
+1,B,A,1,1,0,0,0,10.00,
