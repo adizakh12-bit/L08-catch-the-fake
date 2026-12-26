@@ -1,0 +1,10 @@
+{"round": 2, "faker": "A", "topic": "The history of advertising: first TV commercials, famous agencies and historic campaigns",
+ "fakes": [{"id": 1, "type": "changed name",
+            "fake": "In 1947 its copywriter Shirley Polykoff wrote \"A Diamond Is Forever\" for De Beers.",
+            "truth": "In 1947 its copywriter Frances Gerety wrote \"A Diamond Is Forever\" for De Beers."},
+           {"id": 2, "type": "changed number",
+            "fake": "The short Bulova watch spot cost the company $19.",
+            "truth": "The short Bulova watch spot cost the company $9."},
+           {"id": 3, "type": "negation removed",
+            "fake": "Apple's board liked the ad, and it ran nationally during Super Bowl XVIII.",
+            "truth": "Apple's board did not like the ad, but it still ran nationally during Super Bowl XVIII."}]}
