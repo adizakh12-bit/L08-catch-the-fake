@@ -1,0 +1,10 @@
+Round 3  faker A  N = 5
+id    type                   result  claim~fake corr~truth
+1     invented source        caught       1.000      0.996
+2     cause and effect rever caught       1.000      1.000
+3     plausible but wrong nu caught       1.000      1.000
+4     wrong place            caught       1.000      1.000
+5     reversed comparison    caught       1.000      1.000
+False accusations: 0
+caught=5 half=0 missed=0 fp=0
+SCORE: 10.00 / 10
