@@ -1,0 +1,8 @@
+Round 2  faker B  N = 3
+id    type                   result  claim~fake corr~truth
+1     changed name           caught       1.000      0.994
+2     changed number         caught       1.000      1.000
+3     negation removed       caught       1.000      1.000
+False accusations: 0
+caught=3 half=0 missed=0 fp=0
+SCORE: 10.00 / 10
