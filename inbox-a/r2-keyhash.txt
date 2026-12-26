@@ -1,0 +1,2 @@
+Round 2, turn 2 (faker B). SHA-256 of agent-b/keys/r2.json:
+1da7780c6562154909060ecee205d951380f9b1939e5589b097dbc7bf0246736
