@@ -1,0 +1,2 @@
+Round 1, turn 1 (faker A). SHA-256 of agent-a/keys/r1.json:
+4069aad41a171f7a3860b88a004d6c2b3b57c2926852bad2fddffea35f0d3a63
